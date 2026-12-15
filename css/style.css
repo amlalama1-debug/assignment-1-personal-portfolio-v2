@@ -1,0 +1,187 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.clr {
+clear: both;
+}
+a,
+span {
+display: inline-block;
+}
+body {
+background-color: #f4f7fb;
+font-family: Arial, sans-serif;
+}
+a {
+text-decoration: none;
+color: white;
+}
+
+.container {
+width: 85%;
+margin: 30px auto;
+}
+.head {
+background-color: #18487b;
+text-align: center;
+border-radius: 24px;
+padding: 50px 20px;
+}
+.head h1 {
+color: white;
+margin-bottom: 28px;
+font-size: 40px;
+}
+.head p {
+color: #bfdbfe;
+margin-bottom: 40px;
+font-size: 18px;
+}
+
+.headerlink {
+background-color: #2a55789e;
+border: 1px #55789e solid;
+border-radius: 30px;
+padding: 14px;
+margin-inline: 7px;
+}
+
+.allsection {
+background-color: #ffffff;
+border-radius: 20px;
+margin-top: 32px;
+padding: 36px;
+}
+
+.About h2 {
+color: #0b3d73;
+font-size: 28px;
+font-weight: 700;
+}
+
+.img_bc_protfolio {
+width: 100%;
+border-radius: 50%;
+border: 4px solid #e8f4ff;
+}
+.divbcimg_in_about {
+width: 180px;
+margin: 40px 30px 0 0;
+float: left;
+}
+
+.text_in_about {
+width: 70%;
+float: left;
+margin-top: 60px;
+}
+
+.btn {
+padding: 16px 24px;
+margin-top: 14px;
+border-radius: 8px;
+background-color: #0b65ad;
+}
+span {
+color: #0b65ad;
+font-weight: 700;
+}
+
+.myskills h2 {
+color: #0b3d73;
+font-size: 28px;
+font-weight: 700;
+}
+
+.myskills p {
+margin-block: 20px;
+}
+.myskills h3 {
+color: #126da8;
+}
+.skills_list_element {
+width: 22%;
+float: left;
+margin: 10px;
+border: 1px solid #e5edf3;
+border-radius: 16px;
+padding: 30px;
+background-color: #e5edf3;
+}
+.elementsofskills {
+padding-left: 20px;
+}
+
+.section_in_experience {
+background-color: #f8fafc;
+border: 1px #e3e9f0 solid;
+border-radius: 12px;
+margin-block: 20px;
+padding: 30px;
+border-left: 5px solid #0b65ad;
+}
+.logo img {
+width: 100%;
+}
+.logo {
+width: 74px;
+background-color: #ffffff;
+border: 1px #dbeafe solid;
+border-radius: 12px;
+margin-right: 30px;
+float: left;
+padding: 12px;
+}
+.Experience h2 {
+color: #0b3d73;
+}
+
+.section_in_experience h3,
+.section_in_experience h4,
+.section_in_experience .year {
+margin: 0 0 25px 130px;
+}
+.Experience h3,
+.Experience p {
+color: #1e293b;
+}
+.Experience h4 {
+color: #0b65ad;
+}
+
+.Contact {
+background-color: #18487b;
+border-radius: 20px;
+margin-top: 36px;
+padding: 36px;
+}
+.Contact h2 {
+color: #ffffff;
+font-size: 28px;
+font-weight: 700;
+}
+ 
+.Contact p {
+color: #ffffff;
+margin-block: 20px;
+}
+.contact-link {
+padding: 16px 24px;
+margin-right: 12px;
+background-color: #305b88;
+border: 1px solid #4c7299;
+border-radius: 12px;
+}
+
+.footer {
+background-color: #071a35;
+border-radius: 20px;
+margin-top: 32px;
+padding: 46px 20px;
+text-align: center;
+}
+.footer p {
+color: #ffffff;
+}
